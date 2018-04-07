@@ -30,6 +30,10 @@ One of my sources was the article [An AFSK Interface for Android Smartphones](ht
 
 ![Schematic](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/reference_01.jpg)
 
+## Quotes
+
+> Some quote
+
 ## Questions? Suggestions?
 You are more than welcome to contact me with any questions, suggestions or propositions regarding this project. You can:
 
