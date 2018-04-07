@@ -20,6 +20,14 @@ The idea of this circuit is not new. Many of its variants were published in the 
 
 One of my sources was the article [An AFSK Interface for Android Smartphones](https://github.com/4x1md/phone_rtty_interface/blob/master/docs/An_AFSK_Interface_for_Android_Smartphones.pdf) by Wolfgang Philips, W8DA, and Martin Huyett, K0BXB, which was published in the May 2012 issue of QST.
 
+![Assembled device](../images/avr_frs_shield.jpg)
+
+```../images/avr_frs_shield.jpg```
+
+![Assembled device](https://raw.githubusercontent.com/wiki/4x1md/test_repo/images/avr_frs_shield.jpg)
+
+```https://raw.githubusercontent.com/wiki/4x1md/test_repo/images/avr_frs_shield.jpg```
+
 ![Schematic](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/reference_01.jpg)
 
 ## Questions? Suggestions?
